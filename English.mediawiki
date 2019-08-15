@@ -1,1 +1,2 @@
 == MAIN ==
+After opening the application, the world will appear in the list. Click to enter the World Details page.
